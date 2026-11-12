@@ -129,7 +129,7 @@ See also: the [vanilla-hcaptcha](https://github.com/hCaptcha/vanilla-hcaptcha) W
 [hCaptcha Component Library for Vue.js](https://github.com/hCaptcha/vue-hcaptcha)
 
 #### SolidJS
-[hCaptcha Component Library for Solid](https://code.vexcited.com/vexcited/solid-hcaptcha)
+[hCaptcha Component Library for Solid](https://code.vexcited.com/hcaptcha/solid)
 
 ## Backend
 
